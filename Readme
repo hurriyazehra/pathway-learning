@@ -1,0 +1,340 @@
+Update the existing website’s visual design and color theme to make it look **premium, modern, polished, academic, and competition-ready**.
+
+### IMPORTANT
+
+Do NOT change, remove, rename, or break any existing functionality.
+
+Keep:
+
+* All existing domains
+* All existing fields
+* All roadmaps
+* All study notes
+* All resources
+* All projects
+* All search functionality
+* All navigation
+* All progress functionality
+* All existing content
+* All existing pages and components
+* The current app logo
+
+This task is ONLY a visual/UI redesign.
+
+---
+
+# NEW COLOR THEME
+
+Use a refined **Deep Navy + Teal + Warm White** color palette.
+
+### Primary
+
+Deep Navy: `#0F172A`
+
+Use it for:
+
+* Main navigation
+* Important headings where appropriate
+* Primary UI elements
+* Strong visual anchors
+
+### Main Accent
+
+Teal: `#14B8A6`
+
+Use it for:
+
+* Primary buttons
+* Active roadmap stages
+* Progress indicators
+* Selected states
+* Important highlights
+* Interactive elements
+
+### Secondary Accent
+
+Soft Blue: `#3B82F6`
+
+Use it sparingly for:
+
+* Secondary actions
+* Links
+* Information states
+* Small visual accents
+
+### Background
+
+Warm Off-White: `#F8FAFC`
+
+Use this as the main page background.
+
+### Cards
+
+White: `#FFFFFF`
+
+Use for:
+
+* Roadmap cards
+* Domain cards
+* Field cards
+* Note cards
+* Resource cards
+* Project cards
+
+### Main Text
+
+Slate: `#1E293B`
+
+### Secondary Text
+
+Muted Slate: `#64748B`
+
+### Borders
+
+Very subtle light slate/gray borders.
+
+---
+
+# VISUAL STYLE
+
+The overall visual language should communicate:
+
+**Learning + Growth + Career + Technology + Professionalism**
+
+It should feel like a serious modern educational product created for university students.
+
+Avoid making it look like:
+
+* A generic AI-generated website
+* A cryptocurrency dashboard
+* A gaming website
+* An overly corporate enterprise dashboard
+* A childish education app
+* A cybersecurity-themed website
+
+---
+
+# UI DESIGN
+
+Use:
+
+* Clean spacing
+* Strong visual hierarchy
+* Rounded but not overly rounded cards
+* Subtle shadows
+* Thin borders
+* Modern typography
+* Consistent iconography
+* Comfortable reading width for notes
+* Clear section separation
+* Elegant hover states
+* Smooth but subtle transitions
+
+Do NOT overuse:
+
+* Gradients
+* Glassmorphism
+* Glow effects
+* Huge shadows
+* Neon colors
+* Excessive animations
+
+Keep everything clean and intentional.
+
+---
+
+# HOMEPAGE
+
+Make the hero section visually impressive but minimal.
+
+Use the Deep Navy + Warm White combination as the foundation.
+
+The main CTA should use Teal.
+
+Add subtle visual depth around the roadmap concept, but don't overcrowd the hero.
+
+The first impression should immediately feel:
+
+**“This is a high-quality learning platform.”**
+
+---
+
+# DOMAIN & FIELD CARDS
+
+Make domain and field cards visually polished.
+
+Each card should have:
+
+* Clean icon
+* Strong title
+* Short description
+* Subtle hover animation
+* Clear clickable state
+
+On hover:
+
+* Slight elevation
+* Very subtle border/accent transition
+* No dramatic animation
+
+Keep the cards consistent across all domains.
+
+---
+
+# ROADMAP DESIGN
+
+Make the roadmap one of the strongest visual elements of the website.
+
+Use:
+
+* Deep Navy for structure/headings
+* Teal for active/completed progress
+* Soft Blue for supporting highlights
+* Light gray for upcoming/inactive stages
+
+Clearly distinguish:
+
+**Completed → Active → Upcoming**
+
+Use elegant connecting lines between roadmap stages.
+
+The roadmap should feel like a real journey rather than a simple list.
+
+---
+
+# STUDY NOTES
+
+Give the notes section a comfortable reading experience.
+
+Use:
+
+* White content cards
+* Warm Off-White page background
+* Deep Navy headings
+* Slate body text
+* Teal highlights
+* Clear spacing between sections
+
+Make long notes easy to scan with:
+
+* Headings
+* Subheadings
+* Key concept boxes
+* Examples
+* Important-term sections
+* Resource sections
+
+Do not make the reading interface visually crowded.
+
+---
+
+# BUTTONS
+
+Primary buttons:
+
+* Teal background
+* White text
+* Subtle hover state
+
+Secondary buttons:
+
+* White/light background
+* Deep Navy text
+* Subtle border
+
+Keep button styling consistent throughout the entire application.
+
+---
+
+# PROGRESS UI
+
+Make progress visually satisfying but professional.
+
+Use Teal for:
+
+* Completed items
+* Progress bars
+* Completion indicators
+
+Use Soft Blue for:
+
+* Current/active information where appropriate.
+
+Keep progress indicators subtle and elegant.
+
+---
+
+# TYPOGRAPHY
+
+Use a modern, highly readable sans-serif font.
+
+Create clear hierarchy:
+
+Large:
+**Page titles / hero headings**
+
+Medium:
+**Section headings**
+
+Small:
+**Descriptions / metadata**
+
+Body:
+**Comfortable reading size with generous line height**
+
+Avoid excessively large text everywhere.
+
+---
+
+# ICONS
+
+Use one consistent icon style throughout the app.
+
+Do not mix random icon styles.
+
+Icons should support the content rather than dominate it.
+
+---
+
+# RESPONSIVE DESIGN
+
+Preserve and improve the existing responsive behavior.
+
+Make sure the new theme looks equally polished on:
+
+* Desktop
+* Laptop
+* Tablet
+* Mobile
+
+Do not let cards become cramped or text become difficult to read on smaller screens.
+
+---
+
+# FINAL DESIGN DIRECTION
+
+The finished website should look like a **premium university-focused learning and career roadmap platform**.
+
+Think:
+
+**Deep Navy foundation**
++
+**Teal interaction**
++
+**Soft Blue supporting accents**
++
+**Warm White background**
++
+**Clean typography**
++
+**Elegant cards**
++
+**Minimal animations**
+
+The design should be visually distinctive but restrained.
+
+Most importantly:
+
+**DO NOT CHANGE THE EXISTING FUNCTIONALITY OR CONTENT.**
+
+Only improve the visual design, color system, spacing, typography, card styling, roadmap styling, buttons, and overall polish.
